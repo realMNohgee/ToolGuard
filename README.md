@@ -1,4 +1,5 @@
 # ToolGuard ✅
+![CI](https://github.com/realMNohgee/toolguard/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **Pre-flight argument validator for agent tool calls.** Validates arguments against JSON Schema before execution. Catches missing fields, wrong types, out-of-range values, and hallucinated parameters.
 
